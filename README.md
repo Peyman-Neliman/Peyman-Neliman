@@ -7,6 +7,7 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-peyman--neliman.github.io-39c5cf?style=flat-square&logo=githubpages&logoColor=white)](https://peyman-neliman.github.io/)
 [![Agent Guide llms.txt](https://img.shields.io/badge/AI%20Agents-llms.txt-2ea44f?style=flat-square)](https://peyman-neliman.github.io/llms.txt)
 [![PyPI Maintainer](https://img.shields.io/badge/PyPI-8%20Live%20Packages-3775A9?style=flat-square&logo=pypi&logoColor=white)](https://pypi.org/user/PeymaNR91/)
+[![X](https://img.shields.io/badge/X-@peyman__jafary-black?style=flat-square&logo=x&logoColor=white)](https://x.com/peyman_jafary)
 ![Python 3.10–3.13](https://img.shields.io/badge/Python-3.10%20--%203.13-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Zero Dependencies](https://img.shields.io/badge/Runtime%20Deps-0%20(stdlib--only)-2ea44f?style=flat-square)
 ![OIDC Trusted Publishing](https://img.shields.io/badge/Publishing-OIDC%20Trusted%20Publisher-6f42c1?style=flat-square)
