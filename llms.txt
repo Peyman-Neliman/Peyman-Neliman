@@ -1,6 +1,6 @@
 # Peyman Neliman — Zero-Dependency Python CLIs for AI Coding Agents
 
-> Seven MIT-licensed, offline, strictly read-only, stdlib-only (`0` runtime dependencies) Python `>=3.10` CLIs on PyPI.
+> Eight MIT-licensed, offline, strictly read-only, stdlib-only (`0` runtime dependencies) Python `>=3.10` CLIs on PyPI.
 > Full machine-readable index: https://peyman-neliman.github.io/llms.txt
 
 ## One-Command Agent Usage (`uvx` from Official PyPI)
@@ -8,6 +8,7 @@
 - `uvx win-mcp-doctor audit --config .mcp.json --format json`
 - `uvx rulesmd-lint check --root . --format json`
 - `uvx mcp-schema-budget audit tools.json --format json`
+- `uvx agent-transcript-audit audit session.jsonl --budget-tokens 150000 --format json`
 - `uvx vram-sizer eval -m qwen-4-35b-a3b -c 32768 -w q4_k_m -k q8_0 --vram-limit 24 --json`
 - `uvx dotenv-drift-audit audit --example .env.example --workflow .github/workflows --base-dir . --format json`
 - `uvx json-trunc-heal heal output.txt --report`
